@@ -45,7 +45,7 @@ h1 { flex: 1; align-self: center; margin: 0; min-width: 0; font: 400 clamp(42px,
 .block { padding-bottom: clamp(64px, 7.5vw, 108px); }
 .section-heading { display: flex; align-items: center; gap: 16px; margin-bottom: 26px; }
 .section-heading h2 { margin: 0; font: 400 clamp(26px, 2.6vw, 34px)/1.2 var(--serif); letter-spacing: -.02em; }
-.section-mark { background: #dfd0b5; padding: 3px; font: 24px/1 'FZQingKaiS', KaiTi, STKaiti, serif; color: var(--red); }
+.section-mark { font: 24px/1 'FZQingKaiS', KaiTi, STKaiti, serif; color: var(--red); }
 .heading-line { flex: 1; margin-left: 6px; }
 .section-aside { color: var(--muted); font-size: 13px; }
 .video-placeholder { position: relative; display: grid; place-items: center; aspect-ratio: 2.4; min-height: 260px; background: var(--brush-frame), radial-gradient(ellipse at center, #29312b 0, #121917 75%); border: 0; text-align: center; padding: 40px; }
