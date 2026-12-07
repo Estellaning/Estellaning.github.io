@@ -4,28 +4,87 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>The Lantern of Return — Yuxin Wang</title>
-  <meta name="description" content="The Lantern of Return, a tabletop game by Yuxin Wang. Chinese folklore unfolds through cooperative quests and tactical battles.">
+  <meta name="description" content="A tactical tabletop journey through Chinese ghost lore. Explore The Lantern of Return, its physical components, game systems and playtesting.">
+  <meta name="theme-color" content="#171d1b">
   <link rel="canonical" href="https://estellaning.github.io/the-lantern-of-return/">
-  <style>
-    :root { color-scheme: dark; }
-    * { box-sizing: border-box; }
-    body { margin: 0; background: #181d1c; color: #f3f3ed; font: 400 18px/1.6 system-ui, sans-serif; }
-    main { width: min(760px, calc(100% - 48px)); margin: 0 auto; padding: 64px 0 96px; }
-    a { color: inherit; text-underline-offset: 5px; }
-    a:focus-visible { outline: 2px solid #f3f3ed; outline-offset: 6px; }
-    .kind { margin: 64px 0 12px; color: #b8c5c1; }
-    h1 { margin: 0 0 24px; font-size: clamp(36px, 7vw, 60px); line-height: 1.12; }
-    .status { margin-top: 40px; color: #b8c5c1; font-size: 16px; }
-  </style>
+  <meta property="og:title" content="The Lantern of Return — Yuxin Wang">
+  <meta property="og:description" content="A tabletop game of Chinese ghost lore, cooperative trials and tactical duels.">
+  <meta property="og:image" content="https://estellaning.github.io/the-lantern-of-return/assets/tabletop-1600.webp">
+  <link rel="preload" as="font" type="font/woff2" href="/portfolio/fonts/outfit-400.woff2" crossorigin>
+  <link rel="stylesheet" href="lantern.css?v=20261207">
+  <link rel="stylesheet" href="/portfolio/lightbox.css?v=20261113-viewer">
 </head>
 <body>
+  <a class="skip-link" href="#project">Skip to project</a>
+  <header class="site wrap" id="top">
+    <a class="name" href="/">Yuxin Wang</a>
+    <nav aria-label="Main navigation"><a href="#game-portfolio">Game portfolio</a><a href="/#work">All work</a></nav>
+  </header>
   <main>
-    <a href="/#games">All work</a>
-    <p class="kind">Tabletop game · Yuxin Wang</p>
-    <h1>The Lantern of Return</h1>
-    <p>Chinese folklore unfolds through cooperative quests and tactical battles.</p>
-    <p><a href="./how-to-play/">Watch the rules walkthrough</a></p>
-    <p class="status">Project details coming soon.</p>
+    <figure class="cover wrap">
+      <img src="assets/tabletop-2400.webp" srcset="assets/tabletop-1000.webp 1000w, assets/tabletop-1600.webp 1600w, assets/tabletop-2400.webp 2400w" sizes="(min-width: 1440px) 1280px, 90vw" width="2400" height="1600" fetchpriority="high" alt="The Lantern of Return: printed character cards, an accordion rulebook and handmade game pieces arranged on a dark tabletop.">
+      <figcaption><span lang="zh-CN">四方引灯</span><span>A tabletop journey through Chinese ghost lore</span></figcaption>
+    </figure>
+
+    <section class="wrap intro" id="project" aria-labelledby="project-title">
+      <div class="intro-head">
+        <div class="title-row"><span class="seal" lang="zh-CN" aria-label="四方引灯">四方<br>引灯</span><h1 id="project-title"><span>The Lantern</span><span>of Return</span></h1></div>
+        <p class="desc">A tactical tabletop journey through Chinese ghost lore. Travel in teams of three, survive regional trials and gather relics before meeting at the Lantern Court for a final duel.</p>
+        <div class="materials" aria-labelledby="materials-title">
+          <h2 id="materials-title">Bring the journey to your table</h2>
+          <div class="material-actions">
+            <div class="material-item">
+              <button class="material-button primary" type="button" disabled aria-describedby="rulebook-status"><span class="button-seal" lang="zh-CN" aria-hidden="true">书</span><span>Rulebook</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h6c2 0 3 1 3 2v14c0-1-1-2-3-2H5zM14 6c0-1 1-2 3-2h3v14h-3c-2 0-3 1-3 2"/></svg></button>
+              <p id="rulebook-status">Coming soon</p>
+            </div>
+            <div class="material-item">
+              <button class="material-button secondary" type="button" disabled aria-describedby="print-status"><span class="button-seal" lang="zh-CN" aria-hidden="true">印</span><span>Print &amp; Play</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 3h11v15H8zM5 7H3v14h11v-1M11 7h5M11 11h5"/></svg></button>
+              <p id="print-status">Coming soon</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <dl class="facts">
+        <div><dt>Role</dt><dd>Game systems, worldbuilding, visual design &amp; physical prototyping</dd></div>
+        <div><dt>Team</dt><dd>Solo project · Yuxin Wang</dd></div>
+        <div><dt>Players</dt><dd>6–12 · Teams of three</dd></div>
+        <div><dt>Play time</dt><dd>45–60 minutes</dd></div>
+      </dl>
+    </section>
+
+    <section class="wrap block" aria-labelledby="trailer-title">
+      <div class="section-heading"><span class="section-mark" lang="zh-CN" aria-hidden="true">影</span><h2 id="trailer-title">Game trailer</h2><span class="heading-line" aria-hidden="true"></span></div>
+      <div class="video-placeholder" role="img" aria-label="Game trailer coming soon">
+        <div class="placeholder-content"><svg class="lantern-symbol" viewBox="0 0 80 100" fill="none" aria-hidden="true"><path d="M40 3v15M27 18h26M22 25h36l9 22-9 25H22L13 47zM22 25l18 6 18-6M22 72l18-6 18 6M40 31v35M13 47h54M27 79h26M40 79v17M31 87v7M49 87v7"/></svg><p class="placeholder-title">A journey yet to unfold.</p><p class="placeholder-note">Game trailer · Coming soon</p></div>
+      </div>
+    </section>
+
+    <section class="wrap block" id="game-portfolio" aria-labelledby="portfolio-title">
+      <div class="section-heading"><span class="section-mark" lang="zh-CN" aria-hidden="true">卷</span><h2 id="portfolio-title">Game portfolio</h2><span class="heading-line" aria-hidden="true"></span><span class="section-aside">Click to explore</span></div>
+      <div class="boards">
+        <button class="board" type="button" data-full="assets/board-01-full.webp" aria-label="Open project overview and worldbuilding"><img src="assets/board-01.webp" width="2800" height="750" loading="lazy" decoding="async" alt="Project overview: game information, the Lantern Court and four regions of Chinese ghost lore."></button>
+        <button class="board" type="button" data-full="assets/board-02-full.webp" aria-label="Open rulebook and components"><img src="assets/board-02.webp" width="2800" height="749" loading="lazy" decoding="async" alt="The accordion rulebook and physical components, including character cards, maps and tokens."></button>
+        <button class="board" type="button" data-full="assets/board-03-full.webp" aria-label="Open core mechanics and game flow"><img src="assets/board-03.webp" width="2800" height="750" loading="lazy" decoding="async" alt="Core mechanics and game flow, from cooperative regional trials to the Lantern Court duel."></button>
+        <button class="board" type="button" data-full="assets/board-04-full.webp" aria-label="Open prototype and playtesting"><img src="assets/board-04.webp" width="2800" height="750" loading="lazy" decoding="async" alt="Prototype iterations and playtesting changes leading to the final physical edition."></button>
+        <button class="board" type="button" data-full="assets/board-05-full.webp" aria-label="Open map and art design"><img src="assets/board-05.webp" width="2800" height="750" loading="lazy" decoding="async" alt="Map and art design: the octagonal Lantern Court, character sketches and woodcut-inspired cards."></button>
+        <button class="board" type="button" data-full="assets/board-06-full.webp" aria-label="Open game demonstration"><img src="assets/board-06.webp" width="2800" height="750" loading="lazy" decoding="async" alt="A step-by-step game demonstration, from setup and regional trials to the final duel."></button>
+        <button class="board" type="button" data-full="assets/board-07-full.webp" aria-label="Open final physical game photographs"><img src="assets/board-07.webp" width="2800" height="750" loading="lazy" decoding="async" alt="Photographs of the completed game, its printed materials, rulebook, cards and handmade pieces."></button>
+        <button class="board" type="button" data-full="assets/board-08-full.webp" aria-label="Open player testing and future iteration"><img src="assets/board-08.webp" width="2800" height="750" loading="lazy" decoding="async" alt="Player testing photographs and feedback, with plans for future balance and pacing iterations."></button>
+      </div>
+      <p class="board-hint">Select a board to view it in detail. Scroll to zoom; drag to move.</p>
+    </section>
+
+    <section class="wrap block" aria-labelledby="showcase-title">
+      <div class="section-heading"><span class="section-mark" lang="zh-CN" aria-hidden="true">局</span><h2 id="showcase-title">At the table</h2><span class="heading-line" aria-hidden="true"></span></div>
+      <div class="video-placeholder showcase-placeholder" role="img" aria-label="Playthrough and player showcase video coming soon">
+        <div class="placeholder-content"><span class="table-symbol" aria-hidden="true">局</span><p class="placeholder-title">Stories shared across the table.</p><p class="placeholder-note">Playthrough &amp; player showcase · Coming soon</p></div>
+      </div>
+    </section>
   </main>
+
+  <footer class="wrap" id="contact"><div class="footer-rule" aria-hidden="true"><span>灯</span></div><div class="footer-row"><a href="/#work">All work</a><nav aria-label="Personal information"><a href="/#about">About</a><a href="mailto:estellaaaning@gmail.com">Email</a></nav><a href="#top">Back to top</a></div></footer>
+
+  <dialog id="lightbox" aria-label="Enlarged portfolio board"><div class="lightbox-toolbar"><p id="board-label">Portfolio board</p><div class="zoom-controls"><button type="button" id="zoom-out" aria-label="Zoom out">−</button><input type="range" id="zoom-range" min="100" max="600" step="1" value="100" aria-label="Zoom level"><output id="zoom-value" for="zoom-range">100%</output><button type="button" id="zoom-in" aria-label="Zoom in">+</button><button type="button" id="zoom-fit">Fit to screen</button><button type="button" id="close">Close ×</button></div></div><div class="lightbox-scroll" tabindex="0" role="region" aria-label="Portfolio image; use the wheel to zoom and drag to move"><img alt=""></div><p class="lightbox-help">Scroll to zoom · Drag to move · Esc to close</p></dialog>
+  <script src="/assets/portfolio-viewer.js?v=20261113-shared"></script>
 </body>
 </html>
