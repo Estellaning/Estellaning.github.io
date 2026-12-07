@@ -4,65 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rulebook · The Lantern of Return</title>
-  <link rel="stylesheet" href="../lantern.css?v=20261207-materials">
-  <style>
-    .reader { height: 100vh; height: 100dvh; display: flex; flex-direction: column; }
-    .reader-header { padding: 14px clamp(16px, 4vw, 56px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px; }
-    .reader-header h1 { flex: initial; font-size: clamp(24px, 3vw, 36px); }
-    .project-link { color: var(--muted); font-size: 14px; }
-    .reader-actions { display: flex; align-items: center; gap: 18px; }
-    .reader-actions button { color: var(--ink); border: 0; background: transparent; padding: 8px 2px; cursor: pointer; text-decoration: underline; text-underline-offset: 4px; font-size: 15px; }
-    .download { padding: 8px 16px; color: var(--ink); background: var(--red); font-family: var(--serif); font-size: 21px; }
-    .download:hover { color: white; }
-    .spread { flex: 1; overflow: auto; min-height: 0; background: #101512; }
-    .spread img { width: clamp(3200px, 905vw, 5000px); max-width: none; cursor: grab; }
-    .spread.is-dragging img { cursor: grabbing; }
-    .spread.overview img { width: 100%; cursor: default; }
-    @media (max-width: 560px) { .reader-header { padding-block: 8px; } .reader-actions { gap: 12px; } .download { font-size: 18px; } }
-  </style>
+  <link rel="stylesheet" href="../lantern.css?v=20261207-reader2">
+  <link rel="stylesheet" href="../reader.css">
+  <script defer src="/assets/protect.js?v=20261207-media"></script>
 </head>
 <body class="reader">
   <header class="reader-header">
     <div><a class="project-link" href="../#materials">← The Lantern of Return</a><h1>Rulebook</h1></div>
     <nav class="reader-actions" aria-label="Rulebook controls">
       <button type="button" id="view-mode" hidden>Full spread</button>
-      <a class="download" href="../downloads/The-Lantern-of-Return-Rulebook.png" download="The-Lantern-of-Return-Rulebook.png">Download PNG</a>
+      <a class="download" href="../downloads/The-Lantern-of-Return-Rulebook.png?v=2" download="The-Lantern-of-Return-Rulebook.png">Download PNG</a>
     </nav>
   </header>
-  <main class="spread" tabindex="0" aria-label="Illustrated rulebook. Scroll to explore the spread.">
-    <img src="rulebook-preview.webp" width="8169" height="3545" draggable="false" alt="The Lantern of Return English rulebook, including setup, regional trials, combat, the Lantern Court duel and table reference.">
+  <main class="spread" data-start="0.121" tabindex="0" aria-label="Illustrated rulebook. Scroll to explore the spread.">
+    <img src="rulebook-preview.webp?v=2" width="8169" height="3509" draggable="false" alt="The Lantern of Return English rulebook, including setup, regional trials, combat, the Lantern Court duel and table reference.">
   </main>
-  <script>
-    const spread = document.querySelector('.spread');
-    const image = spread.querySelector('img');
-    const toggle = document.querySelector('#view-mode');
-    // Start at the first written panel, immediately to the right of the cover.
-    function showPrologue() {
-      spread.scrollTo(image.clientWidth * 0.121, 0);
-    }
-    showPrologue();
-    toggle.hidden = false;
-    toggle.addEventListener('click', () => {
-      const overview = spread.classList.toggle('overview');
-      toggle.textContent = overview ? 'Reading size' : 'Full spread';
-      if (overview) spread.scrollTo(0, 0);
-      else showPrologue();
-    });
-    let drag;
-    image.addEventListener('pointerdown', event => {
-      if (event.pointerType !== 'mouse' || event.button !== 0 || spread.classList.contains('overview')) return;
-      event.preventDefault();
-      image.setPointerCapture(event.pointerId);
-      drag = { x: event.clientX, y: event.clientY, left: spread.scrollLeft, top: spread.scrollTop };
-      spread.classList.add('is-dragging');
-    });
-    image.addEventListener('pointermove', event => {
-      if (drag) spread.scrollTo(drag.left + drag.x - event.clientX, drag.top + drag.y - event.clientY);
-    });
-    image.addEventListener('lostpointercapture', () => {
-      drag = null;
-      spread.classList.remove('is-dragging');
-    });
-  </script>
+  <script src="../reader.js"></script>
 </body>
 </html>

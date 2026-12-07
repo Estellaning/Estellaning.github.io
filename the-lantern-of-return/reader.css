@@ -1,0 +1,14 @@
+.reader { height: 100vh; height: 100dvh; display: flex; flex-direction: column; }
+.reader-header { padding: 14px clamp(16px, 4vw, 56px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px; }
+.reader-header h1 { flex: initial; font-size: clamp(24px, 3vw, 36px); }
+.project-link { color: var(--muted); font-size: 14px; }
+.reader-actions { display: flex; align-items: center; gap: 18px; }
+.reader-actions button { color: var(--ink); border: 0; background: transparent; padding: 8px 2px; cursor: pointer; text-decoration: underline; text-underline-offset: 4px; font-size: 15px; }
+.download { padding: 8px 16px; color: var(--ink); background: var(--red); font-family: var(--serif); font-size: 21px; }
+.download:hover { color: white; }
+.spread { flex: 1; overflow: auto; min-height: 0; background: #101512; }
+.spread img { width: clamp(3200px, 905vw, 5000px); max-width: none; cursor: grab; }
+.spread.is-dragging img { cursor: grabbing; }
+.spread.overview img { width: 100%; cursor: default; }
+@media (max-width: 560px) { .reader-header { padding-block: 8px; } .reader-actions { gap: 12px; } .download { font-size: 18px; } }
+.spread img + img { margin-top: 18px; }

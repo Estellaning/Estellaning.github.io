@@ -26,9 +26,10 @@ img { display: block; width: 100%; height: auto; }
 .seal { display: inline-grid; place-content: center; flex: 0 0 52px; min-height: 57px; padding: 4px; position: relative; border: 0; background: var(--red); color: #f4e6c9; font: 23px/1.05 'FZQingKaiS', KaiTi, STKaiti, serif; letter-spacing: 2px; transform: rotate(-2deg); margin-top: 9px; }
 h1 { flex: 1; align-self: center; margin: 0; min-width: 0; font: 400 clamp(42px, 4vw, 64px)/1.03 var(--serif); text-wrap: balance; }
 .desc { font-size: 18px; line-height: 1.75; color: #c7cbbf; margin: 28px 0 0; max-width: 36em; }
-.facts { margin: 5px 0 0; position: relative; }
-.facts > div { display: grid; grid-template-columns: max(7.5rem, 25%) 1fr; gap: 20px; padding: 21px 0; position: relative; }
-.facts dt { font-family: var(--serif); font-size: clamp(17px, 1.5vw, 21px); font-weight: 750; text-transform: uppercase; letter-spacing: .09em; color: var(--accent); padding-top: 2px; }
+.instructions-link { display: inline-block; margin-top: 10px; color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
+.facts { margin: 5px 0 0; position: relative; display: grid; grid-template-columns: min-content minmax(0, 1fr); column-gap: clamp(16px, 2vw, 30px); align-content: start; }
+.facts > div { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; padding: 21px 0; position: relative; }
+.facts dt { line-height: 1.2; font-family: var(--serif); font-size: clamp(17px, 1.5vw, 21px); font-weight: 750; text-transform: uppercase; letter-spacing: .09em; color: var(--accent); padding-top: 2px; }
 .facts dd { margin: 0; color: #d2d4c9; font-size: 16px; line-height: 1.6; }
 .materials { margin-top: 36px; }
 .materials h2 { font: 400 clamp(28px, 3vw, 38px)/1.15 var(--serif); margin: 0 0 22px; }
@@ -130,3 +131,9 @@ footer { padding-bottom: 40px; }
 }
 @media (max-width: 370px) { .site nav a:first-child { display: none; } .material-actions { flex-direction: column; } .material-button svg { display: block; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .board img { transition: none; } }
+
+@media (max-width: 480px) {
+  .facts { display: block; }
+  .facts > div { display: block; }
+  .facts dd { margin-top: 7px; }
+}
