@@ -1,6 +1,8 @@
+@font-face { font-family: 'IM FELL English SC'; src: url('assets/fonts/im-fell-english-sc.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'FZQingKaiS'; src: url('assets/fonts/fzqingkais-marks.ttf') format('truetype'); font-weight: 400; font-display: swap; }
 @font-face { font-family: Outfit; src: url('/portfolio/fonts/outfit-400.woff2') format('woff2'); font-weight: 400; font-display: swap; }
 @font-face { font-family: Outfit; src: url('/portfolio/fonts/outfit-600.woff2') format('woff2'); font-weight: 600; font-display: swap; }
-:root { color-scheme: dark; --bg: #171d1b; --ink: #eee5d2; --muted: #b0b4a8; --line: #c6b78a36; --accent: #d3af72; --red: #972b22; --body: Outfit, Arial, sans-serif; --serif: Georgia, 'Times New Roman', serif; --gutter: clamp(22px, 5.5vw, 88px); }
+:root { color-scheme: dark; --bg: #171d1b; --ink: #eee5d2; --muted: #b0b4a8; --line: #c6b78a36; --accent: #d3af72; --red: #972b22; --body: Outfit, Arial, sans-serif; --serif: 'IM FELL English SC', Georgia, 'Times New Roman', serif; --gutter: clamp(22px, 5.5vw, 88px); }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 32px; }
 body { margin: 0; color: var(--ink); background: var(--bg); font: 400 17px/1.65 var(--body); -webkit-font-smoothing: antialiased; }
@@ -21,34 +23,29 @@ img { display: block; width: 100%; height: auto; }
 .cover > img { aspect-ratio: 2.2; object-fit: cover; object-position: 50% 48%; }
 .intro { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: clamp(40px, 7vw, 106px); padding-block: clamp(50px, 6vw, 88px) clamp(70px, 8vw, 116px); }
 .title-row { display: flex; align-items: flex-start; gap: 24px; }
-.seal { display: inline-grid; place-content: center; flex: 0 0 52px; min-height: 57px; padding: 4px; border: 1px solid var(--red); outline: 1px solid var(--red); outline-offset: 3px; background: var(--red); color: #f4e6c9; font: 23px/1.05 KaiTi, STKaiti, serif; letter-spacing: 2px; transform: rotate(-2deg); margin-top: 9px; }
-h1 { margin: 0; font: 400 clamp(44px, 4.9vw, 74px)/1.02 var(--serif); letter-spacing: -.045em; }
-h1 { flex: 1; min-width: 0; display: flex; align-self: center; align-items: center; gap: 2%; }
-h1 img { display: block; height: auto; }
-h1 img:first-child { width: 54.6%; }
-h1 img:last-child { width: 43.4%; }
-@media (max-width: 1050px) { h1 { flex-direction: column; align-items: start; gap: 3px; } h1 img:first-child { width: min(100%, 318px); } h1 img:last-child { width: min(79.5%, 253px); } }
+.seal { display: inline-grid; place-content: center; flex: 0 0 52px; min-height: 57px; padding: 4px; border: 1px solid var(--red); outline: 1px solid var(--red); outline-offset: 3px; background: var(--red); color: #f4e6c9; font: 23px/1.05 'FZQingKaiS', KaiTi, STKaiti, serif; letter-spacing: 2px; transform: rotate(-2deg); margin-top: 9px; }
+h1 { flex: 1; align-self: center; margin: 0; min-width: 0; font: 400 clamp(42px, 4vw, 64px)/1.03 var(--serif); text-wrap: balance; }
 .desc { font-size: 18px; line-height: 1.75; color: #c7cbbf; margin: 28px 0 0; max-width: 36em; }
 .facts { margin: 5px 0 0; border-top: 1px solid var(--line); }
 .facts > div { display: grid; grid-template-columns: max(7.5rem, 25%) 1fr; gap: 20px; padding: 21px 0; border-bottom: 1px solid var(--line); }
-.facts dt { font-family: system-ui, sans-serif; font-size: clamp(17px, 1.5vw, 21px); font-weight: 750; text-transform: uppercase; letter-spacing: .09em; color: var(--accent); padding-top: 2px; }
+.facts dt { font-family: var(--serif); font-size: clamp(17px, 1.5vw, 21px); font-weight: 750; text-transform: uppercase; letter-spacing: .09em; color: var(--accent); padding-top: 2px; }
 .facts dd { margin: 0; color: #d2d4c9; font-size: 16px; line-height: 1.6; }
 .materials { margin-top: 36px; }
 .materials h2 { font: 400 21px/1.4 var(--serif); margin: 0 0 18px; }
 .material-actions { display: flex; gap: 14px; }
 .material-item { flex: 1; min-width: 0; }
-.material-button { display: flex; align-items: center; gap: 12px; width: 100%; padding: 0 16px 0 0; min-height: 62px; border: 1px solid #c7ac7b; border-radius: 0; color: var(--ink); font-size: 20px; font-weight: 600; white-space: nowrap; text-align: left; }
+.material-button { font-family: var(--serif); display: flex; align-items: center; gap: 12px; width: 100%; padding: 0 16px 0 0; min-height: 62px; border: 1px solid #c7ac7b; border-radius: 0; color: var(--ink); font-size: 23px; font-weight: 400; white-space: nowrap; text-align: left; }
 .material-button.primary { background: var(--red); border-color: var(--red); }
 .material-button.secondary { background: #e6d7b9; color: #252b25; }
 .material-button:disabled { cursor: default; opacity: 1; }
-.button-seal { display: grid; place-items: center; align-self: stretch; min-width: 47px; border-right: 1px solid #e6d7b94d; font: 25px KaiTi, STKaiti, serif; }
+.button-seal { display: grid; place-items: center; align-self: stretch; min-width: 47px; border-right: 1px solid #e6d7b94d; font: 25px 'FZQingKaiS', KaiTi, STKaiti, serif; }
 .secondary .button-seal { border-color: #202a2440; }
 .material-button svg { margin-left: auto; width: 21px; min-width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.5; }
 .material-item p { color: var(--muted); font-size: 13px; margin: 7px 0 0; }
 .block { padding-bottom: clamp(64px, 7.5vw, 108px); }
 .section-heading { display: flex; align-items: center; gap: 16px; margin-bottom: 26px; }
 .section-heading h2 { margin: 0; font: 400 clamp(26px, 2.6vw, 34px)/1.2 var(--serif); letter-spacing: -.02em; }
-.section-mark { background: #dfd0b5; padding: 3px; font: 24px/1 KaiTi, STKaiti, serif; color: var(--red); }
+.section-mark { background: #dfd0b5; padding: 3px; font: 24px/1 'FZQingKaiS', KaiTi, STKaiti, serif; color: var(--red); }
 .heading-line { height: 1px; flex: 1; background: var(--line); margin-left: 6px; }
 .section-aside { color: var(--muted); font-size: 13px; }
 .video-placeholder { position: relative; display: grid; place-items: center; aspect-ratio: 2.4; min-height: 260px; background: radial-gradient(ellipse at center, #29312b 0, #121917 75%); border: 1px solid var(--line); text-align: center; padding: 40px; }
@@ -63,11 +60,11 @@ h1 img:last-child { width: 43.4%; }
 .board:hover img { filter: brightness(1.035); }
 .board-hint { margin: 18px 0 0; color: var(--muted); font-size: 14px; }
 .showcase-placeholder { aspect-ratio: 2.8; }
-.table-symbol { display: inline-block; color: var(--accent); border: 1px solid #b19b704d; padding: 5px 15px 9px; margin-bottom: 22px; font: 42px KaiTi, STKaiti, serif; }
+.table-symbol { display: inline-block; color: var(--accent); border: 1px solid #b19b704d; padding: 5px 15px 9px; margin-bottom: 22px; font: 42px 'FZQingKaiS', KaiTi, STKaiti, serif; }
 footer { padding-bottom: 40px; }
 .footer-rule { display: flex; align-items: center; gap: 22px; color: var(--red); }
 .footer-rule::before, .footer-rule::after { content: ''; height: 1px; flex: 1; background: var(--line); }
-.footer-rule span { font: 23px KaiTi, STKaiti, serif; }
+.footer-rule span { font: 23px 'FZQingKaiS', KaiTi, STKaiti, serif; }
 .footer-row { display: flex; justify-content: space-between; align-items: center; gap: 28px; padding-top: 28px; color: var(--muted); font-size: 14px; }
 .footer-row nav { display: flex; gap: 30px; }
 @media (max-width: 1050px) { .intro { gap: 40px; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); } .material-actions { flex-direction: column; gap: 16px; max-width: 360px; } }
@@ -78,7 +75,7 @@ footer { padding-bottom: 40px; }
   .title-row { gap: 19px; } .seal { flex-basis: 44px; min-height: 49px; font-size: 20px; }
   .desc { font-size: 17px; margin-top: 25px; }
   .materials { margin-top: 30px; } .material-actions { flex-direction: row; max-width: none; gap: 12px; }
-  .material-button { gap: 9px; font-size: 17px; padding-right: 12px; } .material-button svg { display: none; } .button-seal { min-width: 35px; font-size: 22px; }
+  .material-button { gap: 8px; font-size: 19px; padding-right: 12px; } .material-button svg { display: none; } .button-seal { min-width: 35px; font-size: 22px; }
   .facts > div { padding: 17px 0; } .facts dd { font-size: 16px; }
   .section-heading { gap: 12px; margin-bottom: 20px; } .section-aside { display: none; }
   .video-placeholder { min-height: 260px; padding: 30px 20px; aspect-ratio: 1.5; }
