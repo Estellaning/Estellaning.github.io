@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Houlang 后浪 / The Next Wave — Yuxin Wang</title>
+  <meta name="description" content="Houlang, a public sculpture at Hunan University in Changsha. Follow the project from the first sketches and fabrication drawings to the unveiling.">
+  <meta name="theme-color" content="#151413">
+  <link rel="canonical" href="https://estellaning.github.io/houlang/">
+  <meta property="og:title" content="Houlang 后浪 / The Next Wave — Yuxin Wang">
+  <meta property="og:description" content="A wave in weathering steel and stainless steel, designed for Hunan University by Yuxin Wang and Yuhuai Zhang.">
+  <meta property="og:image" content="https://estellaning.github.io/houlang/assets/courtyard-1600.webp">
+  <link rel="preload" href="assets/houlang-title.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/portfolio/lightbox.css?v=20261113-viewer">
+  <link rel="stylesheet" href="houlang.css">
+  <script defer src="/assets/protect.js?v=20261207-media"></script>
+</head>
+<body>
+  <a class="skip-link" href="#project">Skip to project</a>
+  <header class="site wrap" id="top">
+    <a class="name" href="/">Yuxin Wang</a>
+    <nav aria-label="Main navigation">
+      <a href="#portfolio">Project portfolio</a>
+      <a href="/#work">All work</a>
+    </nav>
+  </header>
+  <main>
+    <figure class="cover wrap">
+      <img src="assets/courtyard-1600.webp"
+           srcset="assets/courtyard-1024.webp 1024w, assets/courtyard-1600.webp 1600w, assets/courtyard-2848.webp 2848w"
+           sizes="(min-width: 1440px) 1280px, (max-width: 620px) 135vw, 89vw"
+           width="2848" height="1468" fetchpriority="high" draggable="false"
+           alt="Evening rendering of Houlang. Illuminated steel columns rise like a wave from a garden courtyard at Hunan University.">
+    </figure>
+
+    <section class="intro wrap" id="project" aria-labelledby="project-title">
+      <div class="summary">
+        <h1 id="project-title"><span>HOULANG</span> <span lang="zh-CN">后浪</span></h1>
+        <p><em>Houlang</em> means “the waves that follow.” Inspired by the Xiang River beside Hunan University, we varied the height and tilt of each steel column to bring the curve of a breaking wave into the courtyard.</p>
+        <p>The sculpture was a gift from alumni who studied metal corrosion. We paired the deepening patina of weathering steel with the bright surfaces of stainless steel to evoke one generation building on the work of the last.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Role</dt><dd>Co-designer, from concept development to on-site coordination</dd></div>
+        <div><dt>Designers</dt><dd>Yuxin Wang &amp; Yuhuai Zhang</dd></div>
+        <div><dt>Location</dt><dd>Hunan University, Changsha, China</dd></div>
+        <div><dt>Materials</dt><dd>Weathering steel &amp; stainless steel</dd></div>
+        <div><dt>Duration</dt><dd>March 6 – October 15, 2026</dd></div>
+      </dl>
+    </section>
+
+    <section class="wrap portfolio" id="portfolio" aria-labelledby="portfolio-title">
+      <div class="section-heading">
+        <h2 id="portfolio-title">Project Portfolio</h2>
+        <span class="rule" aria-hidden="true"></span>
+        <button type="button" class="enlarge" aria-haspopup="dialog" aria-controls="lightbox">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+          <span>Enlarge</span>
+        </button>
+      </div>
+      <button type="button" class="board" data-full="assets/project-full.webp"
+              aria-haspopup="dialog" aria-controls="lightbox" aria-label="Explore the Houlang portfolio in full screen">
+        <img src="assets/project.webp" width="3200" height="857" loading="lazy" decoding="async" draggable="false"
+             alt="Houlang portfolio showing the site plan, wave sketches, structural details, fabrication drawings and photographs of the installation and unveiling.">
+      </button>
+    </section>
+  </main>
+
+  <footer class="wrap" id="contact">
+    <a href="/#work">All work</a>
+    <nav aria-label="Personal information">
+      <a href="/#about">About</a>
+      <a href="mailto:estellaaaning@gmail.com">Email</a>
+    </nav>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <dialog id="lightbox" aria-label="Houlang project portfolio">
+    <div class="lightbox-toolbar">
+      <p id="board-label">Portfolio board</p>
+      <div class="zoom-controls">
+        <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+        <input type="range" id="zoom-range" min="100" max="600" step="1" value="100" aria-label="Zoom level">
+        <output id="zoom-value" for="zoom-range">100%</output>
+        <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+        <button type="button" id="zoom-fit" aria-label="Fit to screen">Fit<span> to screen</span></button>
+        <button type="button" id="close">Close ×</button>
+      </div>
+    </div>
+    <nav class="chapters" aria-label="Zoom to a section of the portfolio">
+      <button type="button" data-center=".106">Overview</button>
+      <button type="button" data-center=".296">Design</button>
+      <button type="button" data-center=".499" data-zoom="480">Technical</button>
+      <button type="button" data-center=".702">Fabrication</button>
+      <button type="button" data-center=".894">Unveiling</button>
+    </nav>
+    <div class="lightbox-scroll" tabindex="0" role="region" aria-label="Use the section buttons, scroll to zoom or drag to move">
+      <img alt="" draggable="false">
+    </div>
+    <p class="lightbox-help">Choose a section to zoom in · Scroll to zoom · Drag to move · Esc to close</p>
+  </dialog>
+  <script src="/assets/portfolio-viewer.js?v=20261113-shared"></script>
+  <script src="houlang.js"></script>
+</body>
+</html>
